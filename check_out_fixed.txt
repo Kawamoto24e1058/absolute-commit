@@ -1,0 +1,15 @@
+﻿
+> absolute-commit@0.0.1 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+Loading svelte-check in workspace: c:\Users\kharu\Project\absolute-commit
+Getting Svelte diagnostics...
+
+c:\Users\kharu\Project\absolute-commit\[32msrc\routes\api\checkout\+server.ts[39m:4:10
+[31mError[39m: Module '"$env/static/private"' has no exported member 'STRIPE_SECRET_KEY'. 
+[36mimport Stripe from 'stripe';
+import { [35mSTRIPE_SECRET_KEY[36m } from '$env/static/private';[39m
+
+====================================
+[31msvelte-check found 1 error and 0 warnings in 1 file
+[39m

@@ -1,0 +1,37 @@
+﻿
+> absolute-commit@0.0.1 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+Loading svelte-check in workspace: c:\Users\kharu\Project\absolute-commit
+Getting Svelte diagnostics...
+
+c:\Users\kharu\Project\absolute-commit\[32msrc\routes\+layout.svelte[39m:3:28
+[31mError[39m: This import uses a '.ts' extension to resolve to an input TypeScript file, but will not be rewritten during emit because it is not a relative path. (ts)
+[36m	import favicon from "$lib/assets/favicon.svg";
+	import { authState } from [35m"$lib/auth.svelte.ts"[36m;
+	import { auth } from "$lib/firebase";[39m
+
+c:\Users\kharu\Project\absolute-commit\[32msrc\routes\+page.svelte[39m:2:31
+[31mError[39m: This import uses a '.ts' extension to resolve to an input TypeScript file, but will not be rewritten during emit because it is not a relative path. (ts)
+[36m<script lang="ts">
+    import { authState } from [35m"$lib/auth.svelte.ts"[36m;
+</script>[39m
+
+c:\Users\kharu\Project\absolute-commit\[32msrc\routes\challenges\[id]\report\+page.svelte[39m:31:34
+[31mError[39m: No overload matches this call.
+  Overload 1 of 3, '(firestore: Firestore, path: string, ...pathSegments: string[]): DocumentReference<DocumentData, DocumentData>', gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+  Overload 2 of 3, '(reference: CollectionReference<unknown, DocumentData>, path?: string | undefined, ...pathSegments: string[]): DocumentReference<unknown, DocumentData>', gave the following error.
+    Argument of type 'Firestore' is not assignable to parameter of type 'CollectionReference<unknown, DocumentData>'.
+      Type 'Firestore' is missing the following properties from type 'CollectionReference<unknown, DocumentData>': id, path, parent, withConverter, and 2 more.
+  Overload 3 of 3, '(reference: DocumentReference<unknown, DocumentData>, path: string, ...pathSegments: string[]): DocumentReference<DocumentData, DocumentData>', gave the following error.
+    Argument of type 'Firestore' is not assignable to parameter of type 'DocumentReference<unknown, DocumentData>'.
+      Type 'Firestore' is missing the following properties from type 'DocumentReference<unknown, DocumentData>': converter, firestore, id, path, and 2 more. (ts)
+[36m            // 2. Update Firestore
+            const challengeRef = [35mdoc[36m(db, "challenges", challengeId);
+            await updateDoc(challengeRef, {[39m
+
+====================================
+[31msvelte-check found 3 errors and 0 warnings in 3 files
+[39m

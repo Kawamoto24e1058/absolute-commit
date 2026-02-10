@@ -1,0 +1,21 @@
+﻿Loading svelte-check in workspace: c:\Users\kharu\Project\absolute-commit
+Getting Svelte diagnostics...
+
+c:\Users\kharu\Project\absolute-commit\[32msrc\routes\challenges\[id]\report\+page.svelte[39m:31:56
+[31mError[39m: No overload matches this call.
+  Overload 1 of 3, '(firestore: Firestore, path: string, ...pathSegments: string[]): DocumentReference<DocumentData, DocumentData>', gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+  Overload 2 of 3, '(reference: CollectionReference<unknown, DocumentData>, path?: string | undefined, ...pathSegments: string[]): DocumentReference<unknown, DocumentData>', gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+  Overload 3 of 3, '(reference: DocumentReference<unknown, DocumentData>, path: string, ...pathSegments: string[]): DocumentReference<DocumentData, DocumentData>', gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+      Type 'undefined' is not assignable to type 'string'. (ts)
+[36m            // 2. Update Firestore
+            const challengeRef = doc(db, "challenges", [35mchallengeId[36m);
+            await updateDoc(challengeRef, {[39m
+
+====================================
+[31msvelte-check found 1 error and 0 warnings in 1 file
+[39m

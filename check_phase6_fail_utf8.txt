@@ -1,0 +1,16 @@
+﻿
+> absolute-commit@0.0.1 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+Loading svelte-check in workspace: c:\Users\kharu\Project\absolute-commit
+Getting Svelte diagnostics...
+
+c:\Users\kharu\Project\absolute-commit\[32msrc\routes\challenges\new\+page.svelte[39m:4:31
+[31mError[39m: Cannot find module '../../lib/auth.svelte.ts' or its corresponding type declarations. (ts)
+[36m    import { collection, addDoc, serverTimestamp } from "firebase/firestore";
+    import { authState } from [35m"../../lib/auth.svelte.ts"[36m;
+    import { goto } from "$app/navigation";[39m
+
+====================================
+[31msvelte-check found 1 error and 0 warnings in 1 file
+[39m
